@@ -31,4 +31,8 @@ class CalculatorTest {
     void divide_byZero_throws() {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(10, 0));
     }
+    @Test
+    void expo() {
+        assertEquals(2.0, calc.expo(2, 1));
+    }
 }

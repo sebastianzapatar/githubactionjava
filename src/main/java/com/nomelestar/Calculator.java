@@ -18,4 +18,7 @@ public class Calculator {
         if (b == 0) throw new IllegalArgumentException("No se puede dividir por cero");
         return a / b;
     }
+    public double expo(int a, int b) {
+        return Math.pow(a,b);
+    }
 }
